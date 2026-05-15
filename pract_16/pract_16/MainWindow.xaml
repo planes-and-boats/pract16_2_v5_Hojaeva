@@ -1,0 +1,81 @@
+﻿<Window x:Class="pract_16.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:pract_16"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="646" Width="1269">
+    <Grid>
+        <StackPanel Orientation="Vertical">
+            
+            <Label Content="Информация о студентах"
+               Background="Coral" FontSize="20" HorizontalAlignment="Center"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="10,5">
+                <TextBox x:Name="txtInput" FontSize="20" Width="250" ToolTip="Введите фамилию" Margin="5"/>
+                <TextBox x:Name="txtMajor" FontSize="20" Width="150" ToolTip="Специализация" Margin="5"/>
+                <ComboBox x:Name="cbGroup" Width="100" FontSize="20" Margin="5">
+                    <ComboBoxItem>И-21</ComboBoxItem>
+                    <ComboBoxItem>П-12</ComboBoxItem>
+                    <ComboBoxItem>Ь-41</ComboBoxItem>
+                </ComboBox>
+                <TextBox x:Name="txtSubjects" FontSize="18" Width="300" Margin="5"
+                         ToolTip="Формат: Предмет Оценка, Предмет Оценка (через запятую)"/>
+            </StackPanel>
+
+            <StackPanel HorizontalAlignment="Center" Orientation="Horizontal" Margin="10">
+                <DataGrid x:Name="dtStudent" FontSize="16" Height="400" Width="560" Margin="10"
+                      HorizontalAlignment="Center" IsReadOnly="True" AutoGenerateColumns="False"
+                      SelectionMode="Extended" SelectionUnit="FullRow">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Фамилия" Width="150" Binding="{Binding Name}"/>
+                        <DataGridTextColumn Header="Группа" Width="80" Binding="{Binding Group}"/>
+                        <DataGridTextColumn Header="Специализация" Width="130" Binding="{Binding Major}"/>
+                        <DataGridTextColumn Header="Успеваемость" Width="200" Binding="{Binding PerformanceString}"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+
+                <StackPanel Orientation="Vertical" Margin="10" Width="360">
+                    <StackPanel Orientation="Horizontal">
+                        <Button x:Name="butAdd" Content="Добавить" FontSize="14" Foreground="White"
+                            Click="Add_Click" Margin="5" Width="110" Background="Blue"/>
+                        <Button x:Name="butDeleteSelected" Content="Удал. выбр." FontSize="14" Foreground="White"
+                            Click="DeleteSelected_Click" Margin="5" Width="110" Background="DarkRed"/>
+                        <Button x:Name="butClear" Content="Очистить всё" FontSize="14" Foreground="White"
+                            Click="Delete_lst" Margin="5" Width="110" Background="Red"/>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                        <Button x:Name="butMoveUp" Content="Вверх" FontSize="14" Foreground="White"
+                            Click="MoveUp_Click" Margin="5" Width="110" Background="SlateGray"/>
+                        <Button x:Name="butMoveDown" Content="Вниз" FontSize="14" Foreground="White"
+                            Click="MoveDown_Click" Margin="5" Width="110" Background="SlateGray"/>
+                        <Button x:Name="butMerge" Content="Объединить" FontSize="14" Foreground="White"
+                            Click="MergeSelected_Click" Margin="5" Width="110" Background="DarkOrange"/>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                        <Button x:Name="butSortName" Content="Сорт. А-Я" FontSize="14" Foreground="White"
+                            Click="SortName_Click" Margin="5" Width="170" Background="DarkSeaGreen"/>
+                        <Button x:Name="butSortGroup" Content="Сорт. Группы" FontSize="14" Foreground="White"
+                            Click="SortGroup_Click" Margin="5" Width="170" Background="BlueViolet"/>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,15,0,0">
+                        <ComboBox x:Name="cbFilter" Width="170" Height="30" Margin="5" FontSize="16">
+                            <ComboBoxItem>И-21</ComboBoxItem>
+                            <ComboBoxItem>П-12</ComboBoxItem>
+                            <ComboBoxItem>Ь-41</ComboBoxItem>
+                        </ComboBox>
+                        <Button x:Name="butFilt" Content="Фильтровать" FontSize="14" Foreground="White"
+                            Click="Filt_Click" Margin="5" Width="170" Height="30" Background="Purple"/>
+                    </StackPanel>
+
+                    <ListBox x:Name="FiltList" FontSize="16" Margin="5,10,5,5" Height="150"/>
+                    
+                </StackPanel>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Window>

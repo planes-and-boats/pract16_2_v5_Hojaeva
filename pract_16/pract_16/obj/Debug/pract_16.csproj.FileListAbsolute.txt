@@ -1,0 +1,31 @@
+C:\Ходжаева ПР-21\pract_16\pract_16\obj\Debug\pract_16.csproj.AssemblyReference.cache
+C:\Ходжаева ПР-21\pract_16\pract_16\obj\Debug\MainWindow.g.cs
+C:\Ходжаева ПР-21\pract_16\pract_16\obj\Debug\App.g.cs
+C:\Ходжаева ПР-21\pract_16\pract_16\obj\Debug\pract_16_MarkupCompile.cache
+C:\Ходжаева ПР-21\pract_16\pract_16\obj\Debug\pract_16_MarkupCompile.lref
+C:\Ходжаева ПР-21\pract_16\pract_16\bin\Debug\pract_16.exe.config
+C:\Ходжаева ПР-21\pract_16\pract_16\bin\Debug\pract_16.exe
+C:\Ходжаева ПР-21\pract_16\pract_16\bin\Debug\pract_16.pdb
+C:\Ходжаева ПР-21\pract_16\pract_16\obj\Debug\MainWindow.baml
+C:\Ходжаева ПР-21\pract_16\pract_16\obj\Debug\pract_16.g.resources
+C:\Ходжаева ПР-21\pract_16\pract_16\obj\Debug\pract_16.Properties.Resources.resources
+C:\Ходжаева ПР-21\pract_16\pract_16\obj\Debug\pract_16.csproj.GenerateResource.cache
+C:\Ходжаева ПР-21\pract_16\pract_16\obj\Debug\pract_16.csproj.CoreCompileInputs.cache
+C:\Ходжаева ПР-21\pract_16\pract_16\obj\Debug\pract_16.exe
+C:\Ходжаева ПР-21\pract_16\pract_16\obj\Debug\pract_16.pdb
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\bin\Debug\pract_16.exe.config
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\bin\Debug\pract_16.exe
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\bin\Debug\pract_16.pdb
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\obj\Debug\pract_16.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\obj\Debug\pract_16.exe.config
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\obj\Debug\MainWindow.g.cs
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\obj\Debug\App.g.cs
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\obj\Debug\pract_16_MarkupCompile.cache
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\obj\Debug\pract_16_MarkupCompile.lref
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\obj\Debug\MainWindow.baml
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\obj\Debug\pract_16.g.resources
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\obj\Debug\pract_16.Properties.Resources.resources
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\obj\Debug\pract_16.csproj.GenerateResource.cache
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\obj\Debug\pract_16.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\obj\Debug\pract_16.exe
+C:\Users\Пользователь\Desktop\Бред\Алгоритмизация\pract_16\pract_16\obj\Debug\pract_16.pdb
